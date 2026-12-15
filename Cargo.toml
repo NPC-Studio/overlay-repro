@@ -1,0 +1,10 @@
+[package]
+name = "overlay-repro"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+# mistria uses this fork of sdl3-rs
+sdl3 = { git = "https://github.com/sanbox-irl/sdl3-rs.git", rev = "62140f56" }
+glow = "0.18.0"
