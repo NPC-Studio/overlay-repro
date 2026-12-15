@@ -1,7 +1,7 @@
 # Repro of Steam Overlay issue on macOS
 
 When this simple program is ran through steam with something drawing on the overlay, the FPS decreases
-overtime. In testing, it bottoms out at something like ~20 FPS, though it varies. This bug effects
+overtime. In testing, it bottoms out at something like ~20 FPS, though it varies. This bug affects
 the game Fields of Mistria.
 
 ## Build
